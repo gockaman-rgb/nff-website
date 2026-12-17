@@ -1,6 +1,22 @@
 {
-  "last_archive": "JORF_20261216-012942.tar.gz",
+  "last_archive": "JORF_20261217-012844.tar.gz",
   "decrees": [
+    {
+      "jorftext_id": "JORFTEXT000055273395",
+      "jo_date": "17 décembre 2026",
+      "decret_date": "16 décembre 2026",
+      "jo_date_iso": "2026-12-17",
+      "decret_date_iso": "2026-12-16",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273395"
+    },
+    {
+      "jorftext_id": "JORFTEXT000055273369",
+      "jo_date": "17 décembre 2026",
+      "decret_date": "15 décembre 2026",
+      "jo_date_iso": "2026-12-17",
+      "decret_date_iso": "2026-12-15",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273369"
+    },
     {
       "jorftext_id": "JORFTEXT000055260872",
       "jo_date": "16 décembre 2026",
@@ -818,5 +834,5 @@
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048815602"
     }
   ],
-  "content_date": "2026-12-16"
+  "content_date": "2026-12-17"
 }
